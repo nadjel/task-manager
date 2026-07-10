@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستودع المهام المستقبلي | Ibrahim Task Manager</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Tajawal:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>IBRAHIM TASK MANAGER</h1>
+        </header>
+
+        <!-- لوحة المدخلات -->
+        <div class="input-panel">
+            <div class="input-group">
+                <input type="text" id="taskTitle" placeholder="عنوان المهمة المشفرة...">
+            </div>
+            <div class="input-group">
+                <textarea id="taskDesc" placeholder="تفاصيل ووصف المهمة..."></textarea>
+            </div>
+            <button class="btn-add" onclick="addNewTask()">حفظ المهمة</button>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">المهمة</th>
+                        <th style="width: 50%;">الوصف</th>
+                        <th style="width: 25%;">التحكم بالمهمة</th>
+                    </tr>
+                </thead>
+                <tbody id="taskGridBody">
+                </tbody>
+            </table>
+            <div id="emptyMessage" class="no-tasks">لا توجد مهام نشطة في الحاوية الحالية.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
